@@ -9,6 +9,8 @@ Since I have replaced raylib with submodules for it to be compilable on linux, y
 #### If you have:
 - git submodule update --init --recursive
 
+Work has been done of final-assignment branch!
+
 ##### Then just use cmake to compile it
 Linux -> Linux
 ``````
@@ -17,8 +19,7 @@ cmake --preset linux-release && cmake --build --preset linux-release
 
 Windows -> Windows (VS generator is multi-config: configure once, pick config at build time)
 ``````
-cmake --preset windows-msvc
-cmake --build --preset windows-release
+cmake --preset windows-msvc && cmake --build --preset windows-release
 ``````
 
 Linux -> Windows (sudo apt install mingw-w64)
